@@ -111,32 +111,61 @@ Sample Input
 5
 
 Sample Output
-1. Push
+
+1.Push
+
 2. Pop
-3. Peek
-4. Display
-5. Exit
+3. 
+4. Peek
+5. 
+6. Display
+7. 
+8. Exit
+9. 
 Enter your choice: 1
+
 Enter element: 10
+
 Element inserted successfully
+
 Enter your choice: 1
+
 Enter element: 20
+
 Element inserted successfully
+
 Enter your choice: 1
+
 Enter element: 30
+
 Element inserted successfully
+
 Enter your choice: 4
+
 Stack elements are:
+
 30
+
 20
+
 10
+
 Enter your choice: 3
+
 Top element = 30
+
 Enter your choice: 2
+
 Deleted element = 30
+
 Enter your choice: 4
+
 Stack elements are:
+
 20
+
 10
+
 Enter your choice: 5
+
 Program Terminated
