@@ -14,10 +14,15 @@ Sample Input
 
 Sample Output
 1.Push
+
 2.Pop
+
 3.Peek
+
 4.Display
+
 5.Exit
+
 Enter your choice: 1
 Enter element: 10
 Element inserted successfully
