@@ -110,18 +110,12 @@ Sample Input
 
 5
 
-Sample Output
+1. Push
+2. Pop  
+3. Peek
+4. Display
+5. Exit
 
-1.Push
-
-2. Pop
-3. 
-4. Peek
-5. 
-6. Display
-7. 
-8. Exit
-9. 
 Enter your choice: 1
 
 Enter element: 10
