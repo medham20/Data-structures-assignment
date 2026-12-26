@@ -23,6 +23,7 @@ Enter element to search: 60
 
 Element not found
 
+
 Binary search:
 
 Sample Input:
