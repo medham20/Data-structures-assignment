@@ -2,25 +2,45 @@ BST tree:
 Sample Input :
 
 1
+
 50
+
 1
+
 30
+
 1
+
 70
+
 1
+
 20
+
 1
+
 40
+
 1
+
 60
+
 1
+
 80
+
 3
+
 4
+
 5
+
 2
+
 40
+
 6
+
 
 Sample Output :
 
@@ -33,37 +53,49 @@ Sample Output :
 6. Exit
 
 Enter your choice: 1
+
 Enter value: 50
 
 Enter your choice: 1
+
 Enter value: 30
 
 Enter your choice: 1
+
 Enter value: 70
 
 Enter your choice: 1
+
 Enter value: 20
 
 Enter your choice: 1
+
 Enter value: 40
 
 Enter your choice: 1
+
 Enter value: 60
 
 Enter your choice: 1
+
 Enter value: 80
 
 Enter your choice: 3
+
 Inorder Traversal: 20 30 40 50 60 70 80
 
 Enter your choice: 4
+
 Preorder Traversal: 50 30 20 40 70 60 80
 
 Enter your choice: 5
+
 Postorder Traversal: 20 40 30 60 80 70 50
 
 Enter your choice: 2
+
 Enter element to search: 40
+
 Element found 
 
 Traversal tree:
