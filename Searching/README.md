@@ -10,7 +10,8 @@ Enter element to search: 30
 
 Sample Output :
 
-Element found at position 3
+Element found at position 3 
+
 Enter number of elements: 5
 
 Enter array elements:
@@ -31,6 +32,7 @@ Enter element to search: 40
 
 Sample Output :
 Element found at position 4
+
 Enter number of elements: 5
 
 Enter array elements in sorted order:
